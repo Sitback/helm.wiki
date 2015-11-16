@@ -1,1 +1,1 @@
-Welcome to the docker-hat-v2 wiki!
+Welcome to the docker-hat-v2 wiki! You're probably looking for the [[specifications]].
